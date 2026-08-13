@@ -17,6 +17,22 @@ export const metadata: Metadata = {
   description: "Zehra Organizasyon ile hayallerinizdeki düğünleri, kurumsal etkinlikleri ve özel kutlamaları tasarlayın. Ultra-premium lüks deneyim.",
   icons: {
     icon: '/favicon.svg',
+  },
+  openGraph: {
+    title: "Zehra Organizasyon | Lüks Etkinlik ve Düğün Planlama",
+    description: "Zehra Organizasyon ile hayallerinizdeki düğünleri, kurumsal etkinlikleri ve özel kutlamaları tasarlayın. Ultra-premium lüks deneyim.",
+    url: 'https://zehraorganizasyon.vercel.app',
+    siteName: 'Zehra Organizasyon',
+    images: [
+      {
+        url: '/images/royal_wedding.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'Zehra Organizasyon',
+      },
+    ],
+    locale: 'tr_TR',
+    type: 'website',
   }
 };
 
