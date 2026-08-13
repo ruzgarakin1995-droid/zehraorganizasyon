@@ -21,10 +21,10 @@ const EventsHeader = () => {
   }, []);
 
   const navLinks = [
-    { name: 'Hakkımızda', href: '/test-events/hakkimizda' },
-    { name: 'Hizmetler', href: '/test-events/hizmetler' },
-    { name: 'Mekanlar', href: '/test-events/mekanlar' },
-    { name: 'Galeri', href: '/test-events/galeri' }
+    { name: 'Hakkımızda', href: '/hakkimizda' },
+    { name: 'Hizmetler', href: '/hizmetler' },
+    { name: 'Mekanlar', href: '/mekanlar' },
+    { name: 'Galeri', href: '/galeri' }
   ];
 
   return (
@@ -36,7 +36,7 @@ const EventsHeader = () => {
       >
         <div className="max-w-7xl mx-auto px-6 md:px-12 flex justify-between items-center">
           {/* Logo */}
-          <Link href="/test-events" className="z-50 flex flex-col items-start md:items-center justify-center">
+          <Link href="/" className="z-50 flex flex-col items-start md:items-center justify-center">
             <span className={`${greatVibes.className} text-4xl md:text-5xl text-white leading-none capitalize`}>
               Zehra
             </span>

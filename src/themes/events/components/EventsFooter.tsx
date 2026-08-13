@@ -12,7 +12,7 @@ const EventsFooter = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
           {/* Brand & Intro */}
           <div className="col-span-1 md:col-span-1 flex flex-col">
-            <Link href="/test-events" className="flex flex-col items-start mb-6">
+            <Link href="/" className="flex flex-col items-start mb-6">
               <span className={`${greatVibes.className} text-4xl md:text-5xl text-white leading-none capitalize`}>
                 Zehra
               </span>
@@ -39,10 +39,10 @@ const EventsFooter = () => {
           <div>
             <h4 className="text-white text-xs uppercase tracking-[0.2em] mb-6">Keşfet</h4>
             <ul className="flex flex-col gap-4 font-light text-sm">
-              <li><Link href="/test-events/hakkimizda" className="hover:text-[#C19A6B] transition-colors">Hakkımızda</Link></li>
-              <li><Link href="/test-events/hizmetler" className="hover:text-[#C19A6B] transition-colors">Hizmetlerimiz</Link></li>
-              <li><Link href="/test-events/mekanlar" className="hover:text-[#C19A6B] transition-colors">Anlaşmalı Mekanlar</Link></li>
-              <li><Link href="/test-events/galeri" className="hover:text-[#C19A6B] transition-colors">Galeri</Link></li>
+              <li><Link href="/hakkimizda" className="hover:text-[#C19A6B] transition-colors">Hakkımızda</Link></li>
+              <li><Link href="/hizmetler" className="hover:text-[#C19A6B] transition-colors">Hizmetlerimiz</Link></li>
+              <li><Link href="/mekanlar" className="hover:text-[#C19A6B] transition-colors">Anlaşmalı Mekanlar</Link></li>
+              <li><Link href="/galeri" className="hover:text-[#C19A6B] transition-colors">Galeri</Link></li>
             </ul>
           </div>
 
@@ -50,10 +50,10 @@ const EventsFooter = () => {
           <div>
             <h4 className="text-white text-xs uppercase tracking-[0.2em] mb-6">Hizmetler</h4>
             <ul className="flex flex-col gap-4 font-light text-sm">
-              <li><Link href="/test-events/hizmetler#dugun" className="hover:text-[#C19A6B] transition-colors">Düğün Organizasyonu</Link></li>
-              <li><Link href="/test-events/hizmetler#kurumsal" className="hover:text-[#C19A6B] transition-colors">Kurumsal Etkinlikler</Link></li>
-              <li><Link href="/test-events/hizmetler#ozel" className="hover:text-[#C19A6B] transition-colors">Özel Kutlamalar</Link></li>
-              <li><Link href="/test-events/hizmetler#catering" className="hover:text-[#C19A6B] transition-colors">Catering ve Menü</Link></li>
+              <li><Link href="/hizmetler#dugun" className="hover:text-[#C19A6B] transition-colors">Düğün Organizasyonu</Link></li>
+              <li><Link href="/hizmetler#kurumsal" className="hover:text-[#C19A6B] transition-colors">Kurumsal Etkinlikler</Link></li>
+              <li><Link href="/hizmetler#ozel" className="hover:text-[#C19A6B] transition-colors">Özel Kutlamalar</Link></li>
+              <li><Link href="/hizmetler#catering" className="hover:text-[#C19A6B] transition-colors">Catering ve Menü</Link></li>
             </ul>
           </div>
 

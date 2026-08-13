@@ -71,7 +71,7 @@ export default function EventsServicesPage() {
                   <p className="text-[#4A403A]/80 font-light text-lg leading-relaxed mb-8">
                     {service.desc}
                   </p>
-                  <Link href={`/test-events/hizmetler/${service.id}`} className="self-start border border-[#C19A6B] text-[#C19A6B] px-8 py-3 text-sm uppercase tracking-widest hover:bg-[#C19A6B] hover:text-white transition-colors duration-300">
+                  <Link href={`/hizmetler/${service.id}`} className="self-start border border-[#C19A6B] text-[#C19A6B] px-8 py-3 text-sm uppercase tracking-widest hover:bg-[#C19A6B] hover:text-white transition-colors duration-300">
                     Detayları Keşfet
                   </Link>
                 </div>

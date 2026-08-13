@@ -41,7 +41,7 @@ const HeroSection = () => {
             <ChevronRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </button>
           <Link 
-            href="/test-events/hizmetler"
+            href="/hizmetler"
             className="border border-white/30 text-white px-8 py-4 rounded-none hover:bg-white/10 transition-colors duration-300 backdrop-blur-sm tracking-widest text-sm uppercase text-center flex items-center justify-center"
           >
             Hizmetlerimizi Keşfet
